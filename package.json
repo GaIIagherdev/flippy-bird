@@ -1,0 +1,20 @@
+{
+  "name": "flippy-bird",
+  "version": "1.0.0",
+  "description": "A small canvas arcade game with one-button bird flight.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 -m http.server 4175",
+    "test": "node --test test/game-core.test.mjs",
+    "check": "node --check src/game-core.mjs && node --check src/app.mjs"
+  },
+  "keywords": [
+    "canvas",
+    "game",
+    "flappy",
+    "arcade"
+  ],
+  "author": "pwxiao"
+}
